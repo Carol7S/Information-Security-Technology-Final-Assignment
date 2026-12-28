@@ -1,0 +1,8 @@
+.venv/
+.testdeps/
+.tmp/
+__pycache__/
+*.py[cod]
+data/cifar10/
+results/
+*.log
